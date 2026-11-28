@@ -1,7 +1,6 @@
 # 1151VR-HW6-414262351-DPT
 
 - YouTube : <https://youtu.be/v7s8htoKpPs?si=wrJsMNMeX0Jp5TdL>
-- GitHub : <https://github.com/cheese91383/1151VR-HW6-414262351-DPT>
 
 主選單（三個關卡與每關最高星數）
 
