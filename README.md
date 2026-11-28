@@ -58,7 +58,7 @@
 | `ItemController.cs` | Apple、Bomb Prefab | 從上方往下掉，低於舞台就 Destroy，被接住時刪除 |
 | `ItemGenerator.cs` | ItemGenerator（空物件） | 每隔 Interval 秒在隨機格子上方產生物品，BombRate 機率是炸彈，Speed 決定掉落速度 |
 | `GameDirector.cs` | GameDirector（空物件） | 主選單、三個關卡的難度參數、倒數與分數 UI、蘋果 +100、炸彈分數減半、時間到結算星星、過關解鎖下一關 |
-| `PointerInput.cs` | （不用掛） | 同時支援舊版 Input Manager 與新版 Input System 的滑鼠/觸控 |
+| `PointerInput.cs` |  | 同時支援舊版 Input Manager 與新版 Input System 的滑鼠/觸控 |
 
 | 功能 | 做法 |
 |---|---|
